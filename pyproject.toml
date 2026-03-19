@@ -1,0 +1,13 @@
+[project]
+name = "swiftui-mcp"
+version = "1.0.0"
+description = "Comprehensive SwiftUI UI & Animation MCP server"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "httpx>=0.28.1",
+    "mcp[cli]>=1.26.0",
+]
+
+[project.scripts]
+swiftui-mcp = "swiftui_mcp:mcp.run"
